@@ -1,5 +1,5 @@
 ## English Version :
-# Welcome to the Official GitHub Wiki for [Website Name]
+### Welcome to the Official GitHub Wiki for [Website Name]
 Your go-to resource for all things related to hosting Minecraft servers! Whether you're a seasoned server admin or just starting your journey into the world of Minecraft hosting, this comprehensive guide will be your one-stop destination for information, tutorials, and best practices.
 
 Our mission is to provide you with the knowledge and tools needed to create, manage, and optimize your Minecraft server hosting experience. From server setup and customization to performance optimization and troubleshooting, we've got you covered. Our wiki is continuously updated to keep you informed about the latest trends and technologies in the Minecraft hosting community.
@@ -22,8 +22,8 @@ Whether you're hosting a server for friends, a small community, or a massive pla
 
 Happy hosting!
 
-## French Version :
-# Bienvenue sur le Wiki GitHub Officiel de [Nom du Site]
+##  French Version :
+###  Bienvenue sur le Wiki GitHub Officiel de [Nom du Site]
 
 Votre ressource incontournable pour tout ce qui concerne l'hébergement de serveurs Minecraft ! Que vous soyez un administrateur de serveur chevronné ou que vous commenciez tout juste votre aventure dans le monde de l'hébergement Minecraft, ce guide complet sera votre destination unique pour l'information, les tutoriels et les bonnes pratiques.
 
